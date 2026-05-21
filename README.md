@@ -13,7 +13,7 @@ The following license notice was included in the archive.
 
 However, this notice does not specify a specific Creative Commons license by
 name or version. Based on the time period when the project was released, and the
-licenses used for other official Adobe Flex and Flex sample projects, CC-BY 3.0
+licenses used for other official Adobe Flex and Flash sample projects, CC-BY 3.0
 seems likely to be an appropriate match for the stated intent of the original
 authors in the notice above.
 
